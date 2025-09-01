@@ -45,3 +45,71 @@ This dashboard is a demo-ready SaaS-style application showcasing enterprise-grad
 
 ## 📂 Project Structure
 
+├── public/ # Static assets
+├── src/
+│ ├── components/ # Reusable UI components
+│ ├── pages/ # Dashboard pages (Next.js routing)
+│ │ ├── index.tsx # Homepage
+│ │ ├── login.tsx # Login Page
+│ │ ├── features/ # Individual feature pages
+│ │ ├── demo.tsx # Demo dashboard
+│ │ ├── contact.tsx # Contact page
+│ │ ├── privacy.tsx # Privacy Policy
+│ │ └── terms.tsx # Terms & Conditions
+│ ├── styles/ # Global styles
+│ └── utils/ # Helper functions
+├── package.json
+└── README.md
+
+
+---
+
+## ⚡ Getting Started
+
+### 1️⃣ Clone Repository
+```bash
+git clone https://github.com/your-username/thewaveinfotech-dashboard.git
+cd thewaveinfotech-dashboard
+
+2️⃣ Install Dependencies
+npm install
+# or
+yarn install
+
+3️⃣ Run Development Server
+npm run dev
+# or
+yarn dev
+
+
+The app will be available at: http://localhost:3000
+
+📦 Build for Production
+npm run build
+npm run start
+
+🔑 Demo Login
+
+For testing purposes, use the following demo credentials:
+
+Email: demo@thewaveinfotech.com
+
+Password: demo123
+
+📜 License
+
+This project is for demo and presentation purposes only.
+Not intended for commercial use without proper licensing.
+
+👨‍💻 Author
+
+TheWaveInfoTech
+Empowering businesses with AI-driven predictive analytics.
+
+
+---
+
+👉 This README is **investor/enterprise ready** — it explains features, tech stack, setup steps, and includes branding.  
+
+Do you want me to also **add screenshots/preview badges** (so when you upload images from your dashboard, they auto-display in the README)?
+
