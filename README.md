@@ -1,73 +1,47 @@
-# Welcome to your Lovable project
+# 🌊 TheWaveInfoTech – AI-Powered Predictive Trend Forecasting & Market Intelligence Dashboard
 
-## Project info
+A modern, responsive, and professional **AI-powered dashboard** built with Next.js/React.js, designed for predictive trend forecasting, market intelligence, and scenario simulation.  
+This dashboard is a demo-ready SaaS-style application showcasing enterprise-grade features.
 
-**URL**: https://lovable.dev/projects/913131b0-9249-41d2-a247-dd1f0ec38a6b
+---
 
-## How can I edit this code?
+## 🚀 Features
 
-There are several ways of editing your application.
+- 🔐 **Authentication** – Login/Logout with email & password (demo-ready)  
+- 📊 **Predictive Analytics Engine** – AI-driven market trend forecasting with graphs and charts  
+- 📈 **Market Intelligence Dashboard** – Competitor activity, KPIs, and industry insights  
+- 📑 **Custom Reports** – Generate AI-driven market reports (downloadable in PDF/CSV)  
+- 🔮 **Scenario Simulation** – Test multiple market strategies with visual comparisons  
+- 📱 **Multi-Device Preview** – Responsive design with desktop, tablet, and mobile views  
+- 🌙 **Dark/Light Mode Toggle**  
+- 🔔 **Notifications Center** (AI alerts & system updates)  
+- 🤝 **Collaboration Demo** – Invite users to access dashboard (mock feature)  
+- 💬 **Chatbot Integration** – AI-powered assistant inside the dashboard  
+- 🍪 **Cookie Consent Banner** – GDPR-friendly cookie banner  
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/913131b0-9249-41d2-a247-dd1f0ec38a6b) and start prompting.
+## 🎨 UI & Theme
 
-Changes made via Lovable will be committed automatically to this repo.
+- Inspired by **WordPress SaaS business themes**  
+- Color Palette:  
+  - Primary: `#79B4B7` (Teal Blue)  
+  - Background: `#FEFBF3` (Light Cream)  
+  - Secondary: `#F8F0DF` (Soft Beige)  
+  - Neutral: `#9D9D9D` (Gray)  
+- Fonts: [Inter](https://fonts.google.com/specimen/Inter) & [Satoshi](https://fonts.google.com/)  
+- Clean, glassy cards with enterprise-style visuals  
 
-**Use your preferred IDE**
+---
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## 🛠️ Tech Stack
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+- **Frontend:** Next.js / React.js (Vibe coding stack)  
+- **Charts & Graphs:** Recharts / Chart.js  
+- **UI Components:** Tailwind CSS / ShadCN UI (optional)  
+- **Hosting/CDN:** Cloudflare  
 
-Follow these steps:
+---
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+## 📂 Project Structure
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/913131b0-9249-41d2-a247-dd1f0ec38a6b) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
