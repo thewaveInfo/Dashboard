@@ -1,0 +1,173 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* TheWaveInfoTech AI Dashboard Design System
+   Color Palette: Teal Blue (#79B4B7), Light Cream (#FEFBF3), Soft Beige (#F8F0DF), Gray (#9D9D9D)
+   All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* TheWaveInfoTech Brand Colors */
+    --background: 45 75% 96%; /* #FEFBF3 Light Cream */
+    --foreground: 0 0% 15%; /* Dark text */
+
+    --card: 45 75% 96%; /* Light cream for cards */
+    --card-foreground: 0 0% 15%;
+
+    --popover: 45 75% 96%;
+    --popover-foreground: 0 0% 15%;
+
+    --primary: 183 25% 60%; /* #79B4B7 Teal Blue */
+    --primary-foreground: 45 75% 96%;
+
+    --secondary: 46 56% 93%; /* #F8F0DF Soft Beige */
+    --secondary-foreground: 0 0% 15%;
+
+    --muted: 46 56% 93%;
+    --muted-foreground: 0 0% 62%; /* #9D9D9D Gray */
+
+    --accent: 183 25% 60%;
+    --accent-foreground: 45 75% 96%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 45 75% 96%;
+
+    --border: 46 30% 88%;
+    --input: 46 30% 88%;
+    --ring: 183 25% 60%;
+
+    --radius: 0.75rem;
+
+    /* Custom Dashboard Colors */
+    --dashboard-glass: 45 75% 98%;
+    --dashboard-glass-border: 46 30% 90%;
+    --success: 142 76% 36%;
+    --success-foreground: 45 75% 96%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 15%;
+    --info: 217 91% 60%;
+    --info-foreground: 45 75% 96%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(183, 25%, 60%), hsl(183, 35%, 70%));
+    --gradient-dashboard: linear-gradient(135deg, hsl(45, 75%, 96%), hsl(46, 56%, 93%));
+    --gradient-glass: linear-gradient(135deg, hsl(45, 75%, 98%), hsl(46, 30%, 95%));
+
+    /* Shadows */
+    --shadow-glass: 0 8px 32px 0 hsl(183, 25%, 60%, 0.1);
+    --shadow-card: 0 4px 16px 0 hsl(0, 0%, 0%, 0.1);
+    --shadow-elegant: 0 10px 40px -12px hsl(183, 25%, 60%, 0.25);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark mode for dashboard */
+    --background: 222.2 84% 4.9%;
+    --foreground: 45 75% 96%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 45 75% 96%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 45 75% 96%;
+
+    --primary: 183 25% 60%;
+    --primary-foreground: 222.2 84% 4.9%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 45 75% 96%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 0 0% 62%;
+
+    --accent: 183 25% 60%;
+    --accent-foreground: 222.2 84% 4.9%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 45 75% 96%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 183 25% 60%;
+
+    --dashboard-glass: 217.2 32.6% 10%;
+    --dashboard-glass-border: 217.2 32.6% 20%;
+
+    --sidebar-background: 217.2 32.6% 8%;
+    --sidebar-foreground: 45 75% 96%;
+    --sidebar-primary: 183 25% 60%;
+    --sidebar-primary-foreground: 45 75% 96%;
+    --sidebar-accent: 217.2 32.6% 15%;
+    --sidebar-accent-foreground: 45 75% 96%;
+    --sidebar-border: 217.2 32.6% 15%;
+    --sidebar-ring: 183 25% 60%;
+
+    --gradient-glass: linear-gradient(135deg, hsl(217.2, 32.6%, 10%), hsl(217.2, 32.6%, 15%));
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-inter antialiased;
+  }
+
+  /* Glass morphism effects */
+  .glass-card {
+    @apply backdrop-blur-md bg-dashboard-glass/80 border border-dashboard-glass-border/50 rounded-2xl;
+    box-shadow: var(--shadow-glass);
+  }
+
+  .glass-panel {
+    @apply backdrop-blur-sm bg-dashboard-glass/60 border border-dashboard-glass-border/30 rounded-xl;
+    box-shadow: var(--shadow-card);
+  }
+
+  /* Dashboard animations */
+  .dashboard-enter {
+    @apply animate-fade-in;
+  }
+
+  .chart-hover {
+    @apply transition-all duration-300 hover:scale-105;
+  }
+}
+
+@layer components {
+  /* Custom dashboard utilities */
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+
+  .gradient-dashboard {
+    background: var(--gradient-dashboard);
+  }
+
+  .shadow-elegant {
+    box-shadow: var(--shadow-elegant);
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent;
+  }
+}
